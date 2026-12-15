@@ -27,7 +27,7 @@ if (!defined('IS_ADMIN_FLAG')) {
 
 class EuWithdrawalCore
 {
-    public const VERSION = 'v1.2.0';
+    public const VERSION = 'v1.2.1';
 
     /** zen_mail() module names: our own, so the email hooks touch only our mail. */
     public const MAIL_ACK = 'eu_withdrawal_ack';
@@ -371,7 +371,7 @@ class EuWithdrawalCore
     /** The optional line the customer sees on their order page. */
     public static function customerNote(array $s): string
     {
-        return sprintf(self::text('EU_WITHDRAWAL_CUSTOMER_NOTE'), (string)$s['created_local']);
+        return sprintf(self::text('EU_WITHDRAWAL_CUSTOMER_NOTE_TEXT'), (string)$s['created_local']);
     }
 
     /**

@@ -1,6 +1,20 @@
 EU Withdrawal Button -- changelog
 =================================
 
+v1.2.1
+------
+Released 2026-12-15.
+
+- Fixed: the customer's note on their order said "true". With "Show the
+  Customer a Note on Their Order?" on, the line added to the order's
+  history, which the customer sees on their order page, read "true"
+  instead of "Withdrawal received on" and the date. The setting and the
+  note's wording had the same name, and the setting's value won. The
+  wording is now EU_WITHDRAWAL_CUSTOMER_NOTE_TEXT; if you translated the
+  language file, rename that line in your copy.
+- Nothing changes in the settings or the database. Notes already written
+  stay as they are.
+
 v1.2.0
 ------
 Released 2026-12-09.

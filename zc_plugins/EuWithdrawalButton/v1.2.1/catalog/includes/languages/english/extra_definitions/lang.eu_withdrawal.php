@@ -81,7 +81,9 @@ $define = [
     'EU_WITHDRAWAL_STAFF_NOTE' => 'EU withdrawal received %1$s (ref. %2$s) for %3$s. This acknowledges receipt only; review the withdrawal before acting.',
     'EU_WITHDRAWAL_STAFF_NOTE_WHOLE' => 'the whole order',
     'EU_WITHDRAWAL_STAFF_NOTE_ITEMS' => 'these items: %s',
-    'EU_WITHDRAWAL_CUSTOMER_NOTE' => 'Withdrawal received on %s.',
+    // Not EU_WITHDRAWAL_CUSTOMER_NOTE: that's the setting's name, and a setting is
+    // defined before the language files load, so its value would win.
+    'EU_WITHDRAWAL_CUSTOMER_NOTE_TEXT' => 'Withdrawal received on %s.',
     'EU_WITHDRAWAL_UPDATED_BY' => 'EU Withdrawal Button',
 
     // The order confirmation email (Withdrawal Link in Order Email?), above the
